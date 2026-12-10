@@ -1,0 +1,11 @@
+.venv
+.env
+.vscode
+.cache
+/.cache/
+/.venv/
+/.env/
+/site/
+__pycache__/
+*.py[cod]
+*.pyc
