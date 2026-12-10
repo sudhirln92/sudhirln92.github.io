@@ -1,0 +1,12 @@
+[project]
+name = "sudhirln92-github-io"
+version = "0.1.0"
+description = "Personal Portfolio "
+readme = "README.md"
+authors = [
+    { name = "sudhirln92", email = "sudhirln92@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "zensical"
+]
