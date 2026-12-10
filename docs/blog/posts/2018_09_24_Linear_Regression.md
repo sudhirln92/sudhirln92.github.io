@@ -1,5 +1,8 @@
 ---
 title: "Linear Regression"
+date:
+  created: 2018-09-24
+  updated: 2026-12-10
 authors:
   - sudhir
 pinned: true
