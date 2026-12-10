@@ -1,6 +1,5 @@
 ---
 title: "Reduce Memory Usage"
-
 authors:
   - sudhir
 pinned: false

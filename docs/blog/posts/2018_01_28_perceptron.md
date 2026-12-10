@@ -1,8 +1,5 @@
 ---
 title: "Machine Learning Project: Perceptron"
-date:
-  created: 2018-01-28
-  updated: 2026-12-10
 authors:
   - sudhir
 pinned: false
