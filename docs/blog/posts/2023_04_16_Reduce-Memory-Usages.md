@@ -1,8 +1,6 @@
 ---
 title: "Reduce Memory Usage"
-date:
-  created: 2023-04-16
-  updated: 2023-04-16
+
 authors:
   - sudhir
 pinned: false
