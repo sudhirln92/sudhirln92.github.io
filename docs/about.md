@@ -1,15 +1,3 @@
----
-title: "About"
-icon: lucide/user-round
-date:
-  created: 2018-01-28
-  updated: 2026-12-10
-authors:
-  - sudhir
-pinned: false
-description: "Personal Portfolio"
----
-
 <h1 align="center">👋 Hi, I'm Sudhir Kumar </h1>
 <h3 align="center">Data Scientist | AI/ML Engineer | Agentic AI Specialist</h3>
 <p align="center">
@@ -20,7 +8,6 @@ description: "Personal Portfolio"
 </p>
 
 ## 🚀 Overview
-
 I am an experienced Data Scientist and AI/ML Engineer specializing in Generative AI,
 Agentic AI, NLP, machine learning, and scalable MLOps architectures. I design
 end-to-end AI solutions that combine advanced language models, multi-agent
@@ -44,7 +31,6 @@ orchestration, cloud platforms, and production-grade deployment practices.
 | ☁️ **AI Engineering & MLOps** | ![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoft-azure&logoColor=white) ![Snowflake](https://img.shields.io/badge/-Snowflake-1E90FF?logo=snowflake&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![MLflow](https://img.shields.io/badge/-MLflow-0194E2?logo=python&logoColor=white) ![Word](https://img.shields.io/badge/-Word-2B579A?logo=microsoft-word&logoColor=white) ![PowerPoint](https://img.shields.io/badge/-PowerPoint-B7472A?logo=microsoft-powerpoint&logoColor=white) |
 
 ## 🏅 Badges
-
 <p align="center">
   <a href="https://www.credly.com/badges/19f888ad-4c75-49e3-8f18-e3ae937c9988/public_url" target="_blank"><img src="https://images.credly.com/size/340x340/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" alt="Generative AI Leader" width="120" height="120"/></a>&nbsp;
   <a href="https://www.credly.com/badges/0ed74af8-3d45-47e6-bfa5-f35907333f69/public_url" target="_blank"><img src="https://images.credly.com/size/340x340/images/44994cda-b5b0-44cb-9a6d-d29b57163073/image.png?raw=true" alt="Cloud Digital Leader" width="120" height="120"/></a>&nbsp;
@@ -58,7 +44,7 @@ orchestration, cloud platforms, and production-grade deployment practices.
 | Certifications | Description| Institute | Link | Year|
 | ------ | ------ | ------ | ------ | ----- |
 |Introduction to LangGraph  | Foundation: Introduction to LangGraph | Langchain |  [academy.langchain.com](https://academy.langchain.com/certificates/oorlnbfdkc)| 2026 |
-| Langgraph Essential | Langgraph Essential Python | Langchain |  [academy.langchain.com](https://academy.langchain.com/certificates/djbj976glv)| 2026 |
+| Introduction to LangChain  | Foundation: Introduction to LangChain  | Langchain |  [academy.langchain.com](https://academy.langchain.com/certificates/0kk9kdm5in)| 2026 |
 | Generative AI Leader | GCP Generative AI Leader | GCP |  [credly.com](https://www.credly.com/badges/19f888ad-4c75-49e3-8f18-e3ae937c9988/public_url)| 2025-2028 |
 | Cloud Digital Leader | GCP Cloud Digital Leader | GCP |  [credly.com](https://www.credly.com/badges/0ed74af8-3d45-47e6-bfa5-f35907333f69/public_url)| 2025-2028 |
 | Advanced Kore.AI Chabot Developer | Advanced Kore.AI Chatbot Developer Certificate | Kore.AI |  [kore.ai](https://github.com/sudhirln92/sudhirln92/blob/main/Kore.AI-Adavanced-Training-2021.jpg)| 2021-2023 |
@@ -68,6 +54,7 @@ orchestration, cloud platforms, and production-grade deployment practices.
 ---
 
 ## 📫 Profiles/Contact ✨
+
 
 <p align="left">
   <a href="https://www.kaggle.com/sudhirnl7" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile"/></a>
